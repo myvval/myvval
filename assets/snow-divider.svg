@@ -1,0 +1,17 @@
+<svg width="850" height="24" viewBox="0 0 850 24" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="frost" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e2e8f0" stop-opacity="0" />
+      <stop offset="20%" stop-color="#e2e8f0" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="80%" stop-color="#e2e8f0" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <path d="M 0,14 Q 60,8 120,14 T 240,14 T 360,14 T 480,14 T 600,14 T 720,14 T 850,14" fill="none" stroke="url(#frost)" stroke-width="2.5" stroke-linecap="round" />
+
+  <circle cx="212" cy="10" r="1.5" fill="#f5d061" opacity="0.8" />
+  <circle cx="425" cy="9" r="2" fill="#ffffff" opacity="0.9" />
+  <circle cx="638" cy="10" r="1.5" fill="#f5d061" opacity="0.8" />
+</svg>
