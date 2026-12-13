@@ -83,15 +83,15 @@
   <circle class="snow s5" cx="795" cy="0" r="1.7" />
 
   
-  <text x="50%" y="114" text-anchor="middle" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="52" font-weight="700" fill="url(#titleGrad)">
+  <text x="50%" y="116" text-anchor="middle" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="52" font-weight="700" fill="url(#titleGrad)">
     myvval
   </text>
 
   
-  <text x="50%" y="150" text-anchor="middle" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="4" fill="#a7f3d0">
-    SOFTWARE &amp; BACKEND DEVELOPER • WINTER EDITION
+  <text x="50%" y="150" text-anchor="middle" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="5" fill="#a7f3d0">
+    WINTER EDITION
   </text>
 
   
-  <rect x="315" y="168" width="220" height="2" rx="1" fill="url(#lineGrad)" />
+  <rect x="335" y="168" width="180" height="2" rx="1" fill="url(#lineGrad)" />
 </svg>
