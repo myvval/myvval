@@ -2,7 +2,6 @@
   <img src="./assets/banner-christmas.svg" alt="myvval winter banner" width="100%" />
 
   <h1>🎄 Hi, I'm Jakub Suchánsky ❄️</h1>
-  <h4>Software & Backend Developer</h4>
 </div>
 
 <img src="./assets/snow-divider.svg" alt="" width="100%" />
